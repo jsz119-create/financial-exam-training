@@ -1,0 +1,20 @@
+# 运行数据与产物（不入库）
+data/
+exports/
+imports/
+logs/
+dist/
+build/dist/
+build/build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
